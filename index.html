@@ -24,15 +24,28 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700;9..144,900&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/styles.css?v=11">
+  <link rel="stylesheet" href="css/styles.css?v=12">
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FTM8F24X3H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-FTM8F24X3H');
+  </script>
+
+  <!-- TODO: Search Console verification. Add your property in Google Search Console -> HTML tag method -> paste the meta tag here. -->
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
+    "@id": "https://notaryman.us/#localbusiness",
     "name": "Notaryman",
     "description": "Mobile notary. We cater to clients all over New Jersey. Same-day, evenings and weekends.",
-    "image": "images/notaryman-logo.png",
+    "image": "https://notaryman.us/images/notaryman-logo.png",
     "telephone": "+1-518-430-6483",
     "url": "https://notaryman.us",
     "priceRange": "$$",
@@ -48,8 +61,75 @@
       "latitude": 40.7273,
       "longitude": -74.2346
     },
-    "areaServed": "New Jersey",
-    "openingHours": "Mo-Su 08:00-21:00"
+    "areaServed": [
+      { "@type": "City", "name": "Newark" },
+      { "@type": "City", "name": "East Orange" },
+      { "@type": "City", "name": "Maplewood" },
+      { "@type": "City", "name": "Bloomfield" },
+      { "@type": "City", "name": "Irvington" }
+    ],
+    "serviceType": [
+      "Mobile Notary",
+      "Loan Signing Services",
+      "Notary Signing Agent",
+      "Real Estate & Title Document Notarization",
+      "Wedding Officiant",
+      "Power of Attorney Notarization"
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.5",
+      "reviewCount": "138",
+      "bestRating": "5",
+      "worstRating": "1"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "08:00",
+        "closes": "21:00"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you come to my home or office for notarization?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Notaryman travels to your home, office, hospital bedside, or any location across New Jersey for signature signings. You sign where it's convenient, local, punctual, and personable." }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does a mobile notary cost in New Jersey?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Get the exact quote in one text or call before you book. Mobile notary and loan signing appointments are quoted by call or text with no hidden fees and no hidden travel fees." }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you work evenings and weekends?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Notaryman is available Mon-Sun from 8am to 9pm, with evenings and weekends by appointment. Bank notaries vanish at 5pm — a mobile notary meets your schedule." }
+      },
+      {
+        "@type": "Question",
+        "name": "Are same-day notary appointments available?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes, whenever the schedule allows. Call first for urgent same-day needs, and mention your deadline in the request form so availability can be confirmed by call or text." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you notarize documents at a hospital or nursing home?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Notaryman provides bedside notarization at hospitals, nursing homes, assisted-living facilities, and homebound clients across New Jersey. Visitor rules are confirmed before the appointment." }
+      },
+      {
+        "@type": "Question",
+        "name": "What do I need to bring to a notary appointment?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Bring a valid government-issued photo ID and the unsigned documents. Confirm how many witnesses the document requires before the appointment, and the notary reviews every document before you sign." }
+      }
+    ]
   }
   </script>
 </head>
@@ -314,6 +394,17 @@
           <p class="section-lede">We cater to clients all over New Jersey.</p>
         </div>
 
+        <div class="area-popular reveal">
+          <p class="post-meta">Popular service areas:</p>
+          <ul class="area-city-links">
+            <li><a href="service-area/newark.html">Mobile Notary Newark NJ</a></li>
+            <li><a href="service-area/east-orange.html">Mobile Notary East Orange NJ</a></li>
+            <li><a href="service-area/maplewood.html">Mobile Notary Maplewood NJ</a></li>
+            <li><a href="service-area/bloomfield.html">Mobile Notary Bloomfield NJ</a></li>
+            <li><a href="service-area/irvington.html">Mobile Notary Irvington NJ</a></li>
+          </ul>
+        </div>
+
         <div class="area-layout reveal">
           <div class="area-map">
             <iframe
@@ -438,6 +529,43 @@
         <div class="pricing-note reveal">
           <p>Exact quote by text or phone — no hidden fees, no call centers.</p>
           <a class="btn btn-primary" href="tel:+15184306483">Text or Call for a Quote</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title">Common Questions</h2>
+          <p class="section-lede">Straight answers about how mobile notarization works in New Jersey.</p>
+        </div>
+
+        <div class="blog-posts reveal">
+          <article class="post-card">
+            <h3>Do you come to my home or office for notarization?</h3>
+            <p>Yes. Notaryman travels to your home, office, hospital bedside, or any location across New Jersey for signature signings. You sign where it's convenient — local, punctual, and personable.</p>
+          </article>
+          <article class="post-card">
+            <h3>How much does a mobile notary cost in New Jersey?</h3>
+            <p>Get the exact quote in one text or call before you book. Mobile notary and loan signing appointments are quoted by call or text — no hidden fees and no hidden travel fees.</p>
+          </article>
+          <article class="post-card">
+            <h3>Do you work evenings and weekends?</h3>
+            <p>Yes. Available Mon–Sun · 8am–9pm, with evenings and weekends by appointment. Bank notaries vanish at 5 p.m. — a mobile notary meets your schedule.</p>
+          </article>
+          <article class="post-card">
+            <h3>Are same-day notary appointments available?</h3>
+            <p>Yes, whenever the schedule allows. Call first for urgent same-day needs, and mention your deadline in the request form so availability can be confirmed by call or text.</p>
+          </article>
+          <article class="post-card">
+            <h3>Can you notarize documents at a hospital or nursing home?</h3>
+            <p>Yes. Bedside notarization is available at hospitals, nursing homes, assisted-living facilities, and for homebound clients across New Jersey. Visitor rules are confirmed before the appointment.</p>
+          </article>
+          <article class="post-card">
+            <h3>What do I need to bring to a notary appointment?</h3>
+            <p>Bring a valid government-issued photo ID and the unsigned documents. Confirm how many witnesses the document requires beforehand — every document is checked before you sign.</p>
+          </article>
         </div>
       </div>
     </section>
