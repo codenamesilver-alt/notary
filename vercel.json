@@ -1,0 +1,29 @@
+{
+  "redirects": [
+    {
+      "source": "/service-area/newark.html",
+      "destination": "/service-area/woodbridge.html",
+      "permanent": true
+    },
+    {
+      "source": "/service-area/east-orange.html",
+      "destination": "/service-area/iselin.html",
+      "permanent": true
+    },
+    {
+      "source": "/service-area/maplewood.html",
+      "destination": "/service-area/metuchen.html",
+      "permanent": true
+    },
+    {
+      "source": "/service-area/bloomfield.html",
+      "destination": "/service-area/edison.html",
+      "permanent": true
+    },
+    {
+      "source": "/service-area/irvington.html",
+      "destination": "/service-area/rahway.html",
+      "permanent": true
+    }
+  ]
+}
